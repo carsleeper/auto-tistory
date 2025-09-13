@@ -1,0 +1,1238 @@
+<!-- <!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      청년창업지원금, 시작하기 전에 꼭 알아둘 것들: 신청 경로부터 혜택까지
+    </title>
+    <style>
+      :root {
+        --bg: #0f172a; /* 깊은 남색 배경 */
+        --fg: #e5e7eb; /* 밝은 회색 글자 */
+        --muted: #94a3b8; /* 보조 텍스트 */
+        --primary: #38bdf8; /* 하늘색 포인트 */
+        --accent: #22c55e; /* 초록 포인트 */
+        --warn: #f59e0b; /* 경고색 */
+        --risk: #ef4444; /* 리스크 강조 */
+        --card: #111827; /* 카드 배경 */
+        --box: #0b1220; /* 섹션 배경 */
+        --tableHead: #1f2937; /* 테이블 헤더 */
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--fg);
+        font-family: system-ui, -apple-system, Segoe UI, Roboto,
+          Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif;
+        line-height: 1.75;
+      }
+      a {
+        color: var(--primary);
+        text-decoration: none;
+      }
+      .container {
+        max-width: 1024px;
+        margin: 0 auto;
+        padding: 3rem 1.25rem;
+      }
+      header {
+        margin-bottom: 2rem;
+        animation: fadeInDown 0.9s ease both;
+      }
+      h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin: 0 0 0.75rem;
+        color: #fff;
+      }
+      .subtitle {
+        color: var(--muted);
+        font-size: 1rem;
+      }
+      .tag {
+        display: inline-block;
+        margin-top: 0.5rem;
+        padding: 0.25rem 0.6rem;
+        border-radius: 999px;
+        background: rgba(56, 189, 248, 0.15);
+        color: var(--primary);
+        font-size: 0.85rem;
+      }
+
+      /* 섹션 공통 */
+      .section {
+        background: var(--box);
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        border-radius: 14px;
+        padding: 1.25rem;
+        margin: 1.25rem 0 2rem;
+        position: relative;
+        overflow: hidden;
+      }
+      .section::before {
+        content: "";
+        position: absolute;
+        inset: -40% -40% auto auto;
+        width: 60%;
+        height: 200px;
+        background: radial-gradient(
+          600px 120px at right top,
+          rgba(56, 189, 248, 0.08),
+          transparent 60%
+        );
+        transform: translate3d(0, 0, 0);
+      }
+      .box-title {
+        display: inline-block;
+        padding: 0.5rem 0.75rem;
+        border-radius: 10px;
+        font-weight: 700;
+        margin-bottom: 0.75rem;
+        color: #0b1220;
+        background: linear-gradient(135deg, #67e8f9 0%, #22c55e 100%);
+        box-shadow: 0 2px 10px rgba(34, 197, 94, 0.25);
+      }
+      p {
+        margin: 0.6rem 0 1rem;
+      }
+      .lead {
+        font-size: 1.05rem;
+        color: #e8eef7;
+      }
+
+      /* 리스트 */
+      ul,
+      ol {
+        padding-left: 1.25rem;
+      }
+      li {
+        margin: 0.4rem 0;
+      }
+      .checklist li {
+        position: relative;
+        padding-left: 0.5rem;
+      }
+      .checklist li::marker {
+        color: var(--accent);
+      }
+
+      /* 테이블 */
+      .table-wrap {
+        overflow-x: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1rem 0;
+        font-size: 0.95rem;
+      }
+      thead th {
+        background: var(--tableHead);
+        color: #e5e7eb;
+        text-align: left;
+        padding: 0.75rem;
+        position: sticky;
+        top: 0;
+      }
+      tbody td {
+        border-top: 1px solid rgba(148, 163, 184, 0.18);
+        padding: 0.75rem;
+        vertical-align: top;
+      }
+      tbody tr:nth-child(odd) {
+        background: rgba(148, 163, 184, 0.06);
+      }
+      .num {
+        white-space: nowrap;
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* 강조 배지 */
+      .badge {
+        display: inline-block;
+        padding: 0.15rem 0.5rem;
+        border-radius: 6px;
+        font-size: 0.8rem;
+        font-weight: 600;
+      }
+      .badge-green {
+        background: rgba(34, 197, 94, 0.15);
+        color: var(--accent);
+      }
+      .badge-blue {
+        background: rgba(56, 189, 248, 0.15);
+        color: var(--primary);
+      }
+      .badge-warn {
+        background: rgba(245, 158, 11, 0.18);
+        color: var(--warn);
+      }
+      .badge-risk {
+        background: rgba(239, 68, 68, 0.18);
+        color: var(--risk);
+      }
+
+      /* 콜아웃 */
+      .callout {
+        border-left: 4px solid var(--primary);
+        padding: 0.75rem 1rem;
+        background: rgba(56, 189, 248, 0.08);
+        border-radius: 8px;
+        margin: 1rem 0;
+      }
+
+      /* 애니메이션 */
+      @keyframes fadeInDown {
+        from {
+          opacity: 0;
+          transform: translate3d(0, -8px, 0);
+        }
+        to {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
+      }
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translate3d(0, 10px, 0);
+        }
+        to {
+          opacity: 1;
+          transform: translate3d(0, 0, 0);
+        }
+      }
+      .animate {
+        animation: rise 0.8s ease both;
+      }
+      .animate:nth-of-type(2) {
+        animation-delay: 0.05s;
+      }
+      .animate:nth-of-type(3) {
+        animation-delay: 0.1s;
+      }
+      .animate:nth-of-type(4) {
+        animation-delay: 0.15s;
+      }
+      .animate:nth-of-type(5) {
+        animation-delay: 0.2s;
+      }
+
+      /* 푸터 */
+      footer {
+        color: var(--muted);
+        font-size: 0.9rem;
+        margin-top: 2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>
+          청년창업지원금, 시작하기 전에 꼭 알아둘 것들: 신청 경로부터 혜택까지
+        </h1>
+        <p class="subtitle">
+          대한민국 청년 창업가를 위한 최신 배경 조사와 단계별 가이드. 공식
+          공고·포털의 근거를 토대로 정리했습니다.
+        </p>
+        <span class="tag">주제: 청년창업지원금 · 신청 방법 · 혜택</span>
+      </header>
+
+      <section class="section animate">
+        <div class="box-title">서론 — 왜 지금 ‘청년창업지원금’인가</div>
+        <p class="lead">
+          창업의 첫걸음은 아이디어와 의지에서 시작되지만, 실행에는 자금과 제도
+          이해가 필수적입니다. 특히 대한민국의 청년층을 대상으로 한 창업지원금은
+          사업화 자금, 멘토링, 공간, IR 연계 등 실질적 도움을 제공해 초기
+          리스크를 낮추는 데 의미가 큽니다. 본 글은 최근 공식 공고와 포털 안내를
+          바탕으로, 어떤 프로그램이 있고(무엇을 지원하는지), 누가 신청할 수
+          있으며, 어떻게 신청하는지까지 한눈에 이해할 수 있도록 정리했습니다.
+        </p>
+        <div class="callout">
+          참고: 본 정리는 중소벤처기업부 공고, 정부 포털의 공고문, K-Startup
+          포털 안내, 창업기업확인 시스템 안내, 정부 보도를 토대로 했습니다. 세부
+          조건은 각 연도·회차 공고문이 최종 기준입니다.
+        </div>
+      </section>
+
+      <section class="section animate" id="programs">
+        <div class="box-title">개요 — 어떤 프로그램이 있나</div>
+        <p>
+          주요 청년 대상 창업지원사업으로는 중소벤처기업부 주관의
+          ‘청년창업사관학교(창업성공패키지)’와 창업진흥원·K-Startup 연계
+          ‘초기창업패키지’가 널리 활용됩니다. 이 밖에도 지자체·공공기관별로 별도
+          프로그램이 다수 운영됩니다. 이 같은 분류는 중소벤처기업부의 공식 모집
+          공고와 K-Startup 포털의 사업공고를 통해 확인할 수 있습니다.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>프로그램</th>
+                <th>주관/채널</th>
+                <th>주요 지원</th>
+                <th>지원규모(예시)</th>
+                <th>연령/자격(예시)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>청년창업사관학교</strong>
+                  <span class="badge badge-blue">대표</span>
+                </td>
+                <td>중소벤처기업부 · 온라인 신청은 K-Startup 포털 경유</td>
+                <td>사업화자금, 교육/멘토링, 공간·IR 연계</td>
+                <td>
+                  일반형: <span class="num">최대 약 1억원</span><br />
+                  글로벌형: <span class="num">최대 1.5억원</span><br />
+                  <span class="badge badge-warn">회차·유형별 변동</span>
+                </td>
+                <td>
+                  청년 기준은 사업별 상이하나, 본 사업의 경우 통상
+                  <span class="num">만 39세 이하</span> 적용 사례가 확인됨
+                </td>
+              </tr>
+              <tr>
+                <td><strong>초기창업패키지</strong></td>
+                <td>창업진흥원 연계 · K-Startup 포털 사업공고/신청</td>
+                <td>사업화자금, 멘토링, 공간/IR 연계</td>
+                <td>
+                  평균 <span class="num">약 7천만원</span> 내외, 유형에 따라
+                  <span class="num">최대 1억원</span> 범위 일반적
+                </td>
+                <td>예비·초기 창업 기업 대상(세부 요건은 공고별 확인)</td>
+              </tr>
+              <tr>
+                <td><strong>지자체·공공기관 프로그램</strong></td>
+                <td>각 지자체/공공기관 공고 페이지 또는 K-Startup 연계</td>
+                <td>사업화비, 공간, 컨설팅, 지역 특화 지원</td>
+                <td>지자체·회차별로 상이 — 공고문 확인 필수</td>
+                <td>거주지·업력·업종 기준 등이 추가될 수 있음</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="callout">
+          신청은 대체로 K-Startup 포털에서 해당 사업공고를 찾은 뒤, 온라인으로
+          접수(신청 버튼)하는 절차가 일반적입니다. 일부 지자체는 자체 공고
+          페이지를 통해 접수합니다.
+        </p>
+      </section>
+
+      <section class="section animate" id="eligibility">
+        <div class="box-title">누가 신청할 수 있나 — 자격과 기준</div>
+        <p>
+          청년 기준은 사업에 따라 다르지만, 중소벤처기업부의 청년창업사관학교는
+          통상 만 39세 이하를 적용합니다. 다만 지자체나 특화사업의 경우
+          연령·거주 요건을 다르게 둘 수 있으므로, 반드시 해당 공고문에서 정확한
+          기준을 확인해야 합니다. 또한 예비창업자 대상인지, 초기·업력 기업
+          대상인지도 프로그램마다 구분됩니다.
+        </p>
+        <ul class="checklist">
+          <li>
+            연령 기준: 만 39세 이하(해당 사업 기준 예시). 다른 사업은 별도 기준
+            가능.
+          </li>
+          <li>
+            거주·사업장 요건: 지자체 사업은 거주지나 사업장 소재지 기준을
+            요구하는 경우가 많음.
+          </li>
+          <li>
+            업력/업종: ‘예비’·‘초기’ 구분 및 특정 업종 제외/우대가 있을 수 있음.
+          </li>
+        </ul>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>필수 제출서류(공통 예시)</th>
+                <th>설명</th>
+                <th>비고</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>사업계획서(지정 양식)</td>
+                <td>문제정의, 솔루션, 시장성, 실행/재무계획</td>
+                <td>포털/공고 첨부 양식 사용</td>
+              </tr>
+              <tr>
+                <td>주민등록등본</td>
+                <td>연령·거주 요건 확인</td>
+                <td>최신본 제출 권장</td>
+              </tr>
+              <tr>
+                <td>사업자등록증(해당 시)</td>
+                <td>기업 형태·업력 확인</td>
+                <td>초기/예비는 대체 서류 마련 가능</td>
+              </tr>
+              <tr>
+                <td>통장 사본·재무자료</td>
+                <td>자금 흐름·정산 계좌 명시</td>
+                <td>프로그램별 서식/요건 확인</td>
+              </tr>
+              <tr>
+                <td>자부담 증빙</td>
+                <td>정부지원 비율을 제외한 자기부담 확약/증빙</td>
+                <td>현금/현물 인정 비율은 공고별 상이</td>
+              </tr>
+              <tr>
+                <td>창업기업확인(해당 시)</td>
+                <td>창업기업 여부 확인 절차</td>
+                <td>처리 소요: 약 <span class="num">20일</span> 안내</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="callout">
+          여러 사업에서 정부지원금은 총사업비의 최대 70% 수준(자부담 30% 이상)
+          구조가 일반적입니다. 다만 예외가 있고, 자부담의 현금 비중 등 세부
+          규정은 공고문이 정합니다.
+        </p>
+      </section>
+
+      <section class="section animate" id="benefits">
+        <div class="box-title">어떤 혜택을 받나 — 지원금과 부가 서비스</div>
+        <p>
+          청년창업사관학교는 일반형 기준 최대 약 1억원, 글로벌형은 최대 1.5억원
+          수준의 사업화자금을 예시로 확인할 수 있습니다. 초기창업패키지는 평균
+          약 7천만원 내외에서 최대 1억원 범위가 일반적입니다. 금액은
+          연도·유형·회차에 따라 다를 수 있으니 반드시 해당 연도 공고문을
+          확인하시기 바랍니다.
+        </p>
+        <p>
+          지원금 외에도 교육·멘토링, 사무공간 지원, 투자(IR) 연계 등 비금전적
+          지원이 결합되는 경우가 많아, 단순 비용 보조를 넘어 실행력을 높이는 데
+          도움이 됩니다. 이러한 구성은 K-Startup 포털의 사업소개와 공고첨부
+          문서에서 확인할 수 있습니다.
+        </p>
+
+        <div class="callout">
+          자금 조달 보완 수단으로, 서민금융의 ‘햇살론유스’를 활용할 수 있습니다.
+          정부 보도에 따르면 창업 1년 이내 저소득 청년사업자도 이용 가능하며,
+          한도는 <strong>최대 1,200만원</strong>, 금리는
+          <strong>약 3.6%~4.5%</strong> 수준으로 안내되어 있습니다. 승인 여부는
+          신용/소득/보증 요건에 따라 달라질 수 있습니다.
+        </div>
+      </section>
+
+      <section class="section animate" id="howto">
+        <div class="box-title">신청 방법 — 단계별 가이드</div>
+        <ol>
+          <li>
+            <strong>공고 탐색</strong>: K-Startup 포털에서 ‘청년창업사관학교’,
+            ‘초기창업패키지’ 등 키워드로 사업공고를 확인합니다. 지자체
+            프로그램은 포털 또는 각 지자체 공고 페이지에서 찾을 수 있습니다.
+          </li>
+          <li>
+            <strong>공고문·첨부 양식 다운로드</strong>: 지원 대상,
+            연령·거주·업력 요건, 예산 항목, 자부담 규정, 평가 방식(IR 포함)을
+            꼼꼼히 확인합니다.
+          </li>
+          <li>
+            <strong>온라인 신청서 작성</strong>: 포털의 ‘신청’ 버튼을 통해
+            사업계획서(지정 양식)와 필수 서류를 업로드합니다. 필요 시
+            창업기업확인 절차를 병행합니다(처리 소요 약 20일 안내).
+          </li>
+          <li>
+            <strong>심사 대응</strong>: 서류평가 후 발표평가(IR/프레젠테이션)
+            단계가 일반적입니다. 이후 협약체결을 거쳐 사업비를 집행하고, 정산
+            절차를 따릅니다.
+          </li>
+          <li>
+            <strong>집행·정산 관리</strong>: 지원금은 총사업비의 일부(예:
+            정부지원 70% 이하, 자부담 30% 이상 구조가 흔함)로 집행됩니다. 자부담
+            현금 비중·지급 시점 등은 공고별 규정을 준수합니다.
+          </li>
+        </ol>
+
+        <div class="callout">
+          모집은 공고별 일정에 따라 연 1회 또는 수차례 진행될 수 있습니다. 예산
+          소진 여부와 접수 마감일을 반드시 확인하세요.
+        </div>
+      </section>
+
+      <section class="section animate" id="tips">
+        <div class="box-title">실무 팁 — 선정 가능성을 높이는 준비</div>
+        <ul class="checklist">
+          <li>
+            <strong>수치 중심의 사업계획서</strong>: 시장 규모, 고객 획득 경로,
+            단가·마진 구조, 출시·검증 일정 등 핵심 수치를 명확히 제시합니다.
+          </li>
+          <li>
+            <strong>실행계획과 리스크 관리</strong>: 월별 실행 로드맵, 자금
+            소요와 자부담 조달 계획, 대체 시나리오를 포함합니다.
+          </li>
+          <li>
+            <strong>IR 대비</strong>: 5~10분 내 핵심 메시지를 전달하는
+            발표자료를 준비하고, 예상 질의(시장 검증, 팀 역량, 지출 합리성)에
+            답변을 정리합니다.
+          </li>
+          <li>
+            <strong>사전 상담</strong>: 주관기관(창업진흥원·지자체 등) 문의처에
+            사전 상담을 요청해 적합성·필수 서류·집행 가능 항목을 확인합니다.
+          </li>
+          <li>
+            <strong>증빙의 정확성</strong>: 통장 사본, 자부담 증빙 등은
+            최신본으로 준비하고 항목명·금액·일자를 일치시킵니다.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section animate" id="risks">
+        <div class="box-title">주의사항·리스크 — 다른 시각도 존재한다</div>
+        <p>
+          청년창업지원금은 분명 도움이 되지만, 다음과 같은 유의점도 있습니다.
+        </p>
+        <ul>
+          <li>
+            <span class="badge badge-risk">자부담 부담</span>: 초기 창업자는
+            자부담(총사업비의 약 30% 수준이 흔함)을 충당하는 데 어려움을 겪을 수
+            있습니다.
+          </li>
+          <li>
+            <span class="badge badge-risk">경쟁률·선정 불확실성</span>: 지원
+            수요가 높아 결과를 예측하기 어렵습니다.
+          </li>
+          <li>
+            <span class="badge badge-risk">세부 요건의 차이</span>:
+            지자체·프로그램별로 거주지·업력·업종 제한이 달라 신청 가능 여부가
+            달라질 수 있습니다.
+          </li>
+          <li>
+            <span class="badge badge-warn">연도별 변동</span>: 모집시기와 예산,
+            세부 규정은 매년 바뀔 수 있어 최신 공고 확인이 필수입니다.
+          </li>
+        </ul>
+
+        <div class="callout">
+          공고문(HWP/PDF 첨부 포함)은 항상 최종 근거입니다. 지원한도, 자부담
+          인정 비율, 집행 가능 항목, 평가 방식 등은 해당 연도·회차 공고문으로
+          확인하세요.
+        </div>
+        <p class="muted" style="color: var(--muted); font-size: 0.95rem">
+          근거는 다음과 같습니다: 중소벤처기업부의 최근 모집 공고, 정부 포털에
+          게재된 공고문(청년창업사관학교·세계(글로벌)창업사관학교), K-Startup
+          포털의 사업공고/신청 안내 및 창업기업확인 시스템 안내, 그리고 서민금융
+          관련 정부 보도(햇살론유스)입니다. 본문 수치와 절차 설명은 해당
+          자료에서 확인된 내용에 기반합니다.
+        </p>
+      </section>
+
+      <section class="section animate" id="finance">
+        <div class="box-title">추가 재원 — 융자·보증과의 연계</div>
+        <p>
+          지원금만으로는 부족할 때가 있습니다. 이때 서민금융 상품인
+          ‘햇살론유스’를 고려할 수 있습니다. 정부 보도에 따르면 창업 1년 이내
+          저소득 청년사업자도 이용할 수 있으며, 한도는
+          <strong>최대 1,200만원</strong>, 금리는
+          <strong>약 3.6%~4.5%</strong>로 소개되어 있습니다. 또한
+          중소벤처기업부·중진공·신보 연계의 융자·보증 상품이 병행될 수 있으니,
+          해당 연도 조건과 보증비율은 최신 공고·안내문을 통해 확인하시기
+          바랍니다.
+        </p>
+        <ul class="checklist">
+          <li>지원금 + 서민금융(햇살론유스)로 초기 운영비를 보완</li>
+          <li>중진공·신보 등 보증/융자와 연계해 자금 구조 안정화</li>
+          <li>승인 여부는 신용·소득·보증 요건에 따라 상이 — 사전 상담 권장</li>
+        </ul>
+      </section>
+
+      <section class="section animate" id="sources">
+        <div class="box-title">근거와 출처 — 이렇게 확인했습니다</div>
+        <p>
+          본 글은 다음과 같은 공개 자료를 바탕으로 작성되었습니다. 특정 문구를
+          직접 인용하기보다는, “한 연구/공고/보고서에 따르면…”과 같은 방식으로
+          간접적으로 전달했습니다.
+        </p>
+        <ul>
+          <li>
+            중소벤처기업부의 2025년도 청년창업사관학교 입교생 모집 공고: 청년
+            정의(만 39세 이하 적용 사례), 절차(온라인
+            신청→서류→발표→협약→집행/정산) 등.
+          </li>
+          <li>
+            정부 포털에 게재된 2024년도
+            청년창업사관학교·세계(글로벌)창업사관학교 공고문: 일반형 1억원,
+            글로벌형 1.5억원 등의 지원한도 예시.
+          </li>
+          <li>
+            K-Startup 포털의 사업공고·신청 안내: 온라인 접수 경로,
+            제출서류(사업계획서·자부담 증빙 등), 초기창업패키지의 평균 지원 규모
+            안내.
+          </li>
+          <li>
+            창업기업확인 시스템 안내: 창업기업 여부 확인 절차 및 처리 소요(약
+            20일).
+          </li>
+          <li>
+            정부 보도(서민금융 관련): 창업 1년 내 저소득 청년사업자의 햇살론유스
+            이용 가능, 한도 및 금리 구간.
+          </li>
+        </ul>
+      </section>
+
+      <section class="section animate" id="conclusion">
+        <div class="box-title">결론 — 핵심 정리와 다음 단계</div>
+        <p>
+          요약하면, 대한민국에서 청년창업지원금은 중소벤처기업부의
+          청년창업사관학교와 K-Startup 연계 초기창업패키지가 핵심 축이며,
+          지자체·공공기관의 특화 프로그램이 이를 보완합니다. 신청은 대체로
+          K-Startup 포털을 통한 온라인 접수로 진행되고, 절차는
+          <strong
+            >온라인신청 → 서류심사 → 발표평가(IR) → 협약체결 → 집행/정산</strong
+          >이 일반적입니다. 지원 규모는 청년창업사관학교 일반형 약 1억원,
+          글로벌형 1.5억원, 초기창업패키지 평균 약 7천만원(최대 1억원 범위
+          일반적) 등으로 안내되지만, 세부 금액·인정 항목·자부담 비율은 반드시
+          해당 연도 공고문을 최종 기준으로 확인해야 합니다.
+        </p>
+        <p>
+          실무적으로는 예산 소진과 접수 마감 시점을 엄수하고, 자부담과 증빙을
+          사전에 확보하며, 수치와 실행이 살아있는 사업계획서와 IR을 준비하는
+          것이 중요합니다. 필요 시 ‘햇살론유스’ 같은 서민금융을 병행하여 초기
+          자금 구조를 안정화할 수 있습니다.
+        </p>
+
+        <div class="callout">
+          지금 당장 할 일:
+          <ol>
+            <li>
+              K-Startup 포털에서 본인 업력·연령에 맞는 사업공고를 검색합니다.
+            </li>
+            <li>
+              공고문과 첨부 양식을 다운로드하여 자격·한도·자부담 규정을
+              확인합니다.
+            </li>
+            <li>사업계획서와 제출서류를 준비해 온라인으로 접수합니다.</li>
+          </ol>
+        </div>
+
+        <h3 style="margin-top: 1.5rem">앞으로 더 살펴볼 부분</h3>
+        <ul>
+          <li>
+            2025년 하반기 및 지자체별 ‘청년창업지원금’ 모집 일정과 접수 기간의
+            최신 공고는 무엇인가?
+          </li>
+          <li>
+            공고별 자부담 예외·현금 비중, 연구개발비·시제품비용 등 항목별 인정
+            범위의 세부 규정은 어떻게 다른가?
+          </li>
+          <li>
+            농식품·해양·문화콘텐츠 등 특화형 사업의 금액·우대 조건 최신판은
+            무엇인가?
+          </li>
+          <li>
+            중진공·신보 보증 연계 융자 상품의 2025년 하반기 조건
+            변화(금리·보증비율)는 무엇인가?
+          </li>
+        </ul>
+
+        <p>
+          본 글은 최근 공식 공고와 포털의 안내를 바탕으로 큰 흐름과 실무
+          포인트를 정리했습니다. 다만 사업은 매년 일부 변동되므로, 실제 신청
+          전에는 반드시 해당 연도·회차의 공고문(첨부 HWP/PDF 포함)을 최종
+          확인하시기 바랍니다. 성실한 준비가 좋은 결과로 이어지길 진심으로
+          응원합니다.
+        </p>
+      </section>
+
+      <footer>
+        작성 근거: 중소벤처기업부 공고, 정부 포털 공고문, K-Startup 포털
+        안내/창업기업확인 시스템, 정부 보도(서민금융). 본문 모든 수치·절차는
+        해당 자료에 기반하여 서술되었습니다.
+      </footer>
+    </div>
+  </body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      청년창업지원금, 첫 단추를 정확히: 2025 신청 가이드와 준비 체크리스트
+    </title>
+    <style>
+      :root {
+        --ink: #1b1f23;
+        --sub: #2f6fed;
+        --accent: #00a884;
+        --warn: #e4572e;
+        --muted: #5b6770;
+        --bg: #fcfcff;
+        --box1: #e8f1ff;
+        --box2: #e8fff3;
+        --box3: #fff7e8;
+        --line: #dfe6ee;
+        --shadow: 0 10px 24px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+      }
+
+      html,
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Pretendard", "Noto Sans KR", "Apple SD Gothic Neo",
+          system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial,
+          "맑은 고딕", "Malgun Gothic", sans-serif;
+        line-height: 1.95;
+        font-size: 19px; /* 큼지막하게 */
+        letter-spacing: 0.1px;
+      }
+
+      main {
+        max-width: 960px;
+        margin: 40px auto 120px;
+        padding: 0 20px;
+      }
+
+      h1 {
+        font-size: 2.2rem;
+        line-height: 1.4;
+        margin: 0 0 28px 0;
+        font-weight: 800;
+        color: #0f172a;
+        animation: dropIn 0.7s ease-out both;
+      }
+
+      .lead {
+        font-size: 1.15rem;
+        color: #111827;
+        margin-bottom: 40px;
+      }
+
+      /* 소제목 박스 */
+      .section-header {
+        display: inline-block;
+        padding: 14px 16px;
+        border-radius: 10px;
+        margin: 54px 0 18px;
+        font-weight: 700;
+        box-shadow: var(--shadow);
+        transform: translateY(6px);
+        animation: floatIn 0.7s ease-out both;
+      }
+      .box-blue {
+        background: var(--box1);
+        border: 1px solid #cfe0ff;
+      }
+      .box-green {
+        background: var(--box2);
+        border: 1px solid #cfeee0;
+      }
+      .box-orange {
+        background: var(--box3);
+        border: 1px solid #ffe2b8;
+      }
+
+      /* 형광펜 하이라이트 */
+      .hl {
+        padding: 0 0.2em;
+        box-decoration-break: clone;
+        -webkit-box-decoration-break: clone;
+      }
+      .hl-yellow {
+        background: linear-gradient(transparent 60%, #fff59d 60%);
+      }
+      .hl-green {
+        background: linear-gradient(transparent 60%, #c8f7dc 60%);
+      }
+      .hl-blue {
+        background: linear-gradient(transparent 60%, #cfe9ff 60%);
+      }
+
+      /* 표 */
+      table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        margin: 18px 0 28px;
+        background: #fff;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: var(--shadow);
+      }
+      thead th {
+        background: #f3f6fb;
+        color: #0b2c5f;
+        text-align: left;
+        padding: 16px 18px;
+        font-weight: 800;
+        border-bottom: 1px solid var(--line);
+      }
+      tbody td {
+        padding: 16px 18px;
+        border-bottom: 1px solid var(--line);
+      }
+      tbody tr:last-child td {
+        border-bottom: 0;
+      }
+      tbody tr:hover {
+        background: #f9fbff;
+        transition: background 0.25s ease;
+      }
+
+      /* 리스트 */
+      ul,
+      ol {
+        margin: 14px 0 20px 22px;
+      }
+      li {
+        margin: 6px 0;
+      }
+
+      /* 링크 */
+      a {
+        color: var(--sub);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+        transition: color 0.2s ease;
+      }
+      a:hover {
+        color: #1549ff;
+      }
+
+      /* 카드/콜아웃 */
+      .callout {
+        background: #fff;
+        border: 1px dashed #c5d2e0;
+        border-radius: 12px;
+        padding: 18px 18px 6px;
+        margin: 18px 0 26px;
+      }
+
+      /* 버튼형 링크 */
+      .btn-link {
+        display: inline-block;
+        padding: 12px 16px;
+        border-radius: 10px;
+        background: #14213d;
+        color: #fff;
+        text-decoration: none;
+        margin-right: 10px;
+        box-shadow: 0 6px 18px rgba(20, 33, 61, 0.25);
+        transform: translateY(0);
+        transition: transform 0.15s ease, box-shadow 0.15s ease,
+          filter 0.2s ease;
+      }
+      .btn-link:hover {
+        transform: translateY(-2px);
+        filter: brightness(1.05);
+        box-shadow: 0 10px 22px rgba(20, 33, 61, 0.25);
+      }
+
+      /* 애니메이션 */
+      @keyframes dropIn {
+        from {
+          opacity: 0;
+          transform: translateY(-10px) scale(0.98);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0) scale(1);
+        }
+      }
+      @keyframes floatIn {
+        from {
+          opacity: 0;
+          transform: translateY(14px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(6px);
+        }
+      }
+
+      /* 푸터 요약 */
+      .footnote {
+        color: var(--muted);
+        font-size: 0.95rem;
+        border-top: 1px solid var(--line);
+        margin-top: 40px;
+        padding-top: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>
+        청년창업지원금, 첫 단추를 정확히 끼우는 법 — 2025 신청 가이드와 준비
+        체크리스트
+      </h1>
+
+      <p class="lead">
+        창업 초기의 불확실성을 줄이는 가장 확실한 방법 중 하나는
+        <span class="hl hl-yellow">공식 지원제도</span>를 정확히 이해하고 제때
+        활용하는 일입니다. 본 글은 정부 및 공공 포털에 게재된 공고·안내를
+        바탕으로, 대한민국의 <span class="hl hl-blue">청년창업지원금</span> 주요
+        프로그램, 신청 경로, 자격과 혜택, 그리고 실무 유의사항을 정리했습니다.
+        수시로 달라지는 <span class="hl hl-green">모집 시기·세부규정</span>은
+        반드시 해당 연도 공고문을 최종 근거로 확인하시기 바랍니다.
+      </p>
+
+      <!-- 개요 -->
+      <div class="section-header box-blue">개요 — 무엇을 다루나</div>
+      <p>
+        최근 공고와 포털 안내에 따르면, 청년(사업별 정의 상이)을 대상으로 한
+        대표 프로그램으로 중소벤처기업부 주관의
+        <span class="hl hl-yellow">청년창업사관학교</span>와
+        창업진흥원·K-Startup 연계의
+        <span class="hl hl-blue">초기창업패키지</span>가 널리 운영되고 있습니다.
+        이와 함께 각 지자체·공공기관이 별도의 보조금·육성 프로그램을 다수
+        운영합니다. 신청은 대개
+        <span class="hl hl-green">K-Startup 포털</span>의 사업공고 페이지에서
+        온라인으로 진행되며, 주관기관(또는 지자체) 공고 페이지를 통한 접수도
+        병행됩니다. 이러한 사실은 중소벤처기업부의 공식 공고와 K-Startup 포털
+        안내를 통해 확인할 수 있습니다.
+      </p>
+
+      <!-- 누가 신청할 수 있나 -->
+      <div class="section-header box-green">
+        누가 신청할 수 있나 — 자격과 기본 요건
+      </div>
+      <p>
+        자격 기준은 사업별로 차이가 있지만, 중소벤처기업부의 청년 대상
+        사업에서는 통상
+        <span class="hl hl-blue">만 39세 이하</span>가 기준으로 제시됩니다(세부
+        기준은 공고별 상이). 또한 예비창업자·초기창업자 등
+        <span class="hl hl-yellow">업력 구분</span>에 따라 대상 프로그램이
+        달라질 수 있으며, 일부 지자체 사업의 경우 거주지 요건이나 업종 제한이
+        존재하므로 사전에 확인해야 합니다.
+      </p>
+      <p>
+        공통 제출서류로는 <span class="hl hl-green">사업계획서(지정양식)</span>,
+        주민등록등본, (해당 시) 사업자등록증, 통장 사본, 자부담 증빙 등 기본
+        서류가 요구됩니다. 필요 사업에 한해
+        <span class="hl hl-blue">창업기업확인</span> 절차가 포함될 수 있는데,
+        안내에 따르면 처리에 평균 약 <strong>20일</strong>이 소요될 수 있으므로
+        일정 역산이 중요합니다. 이러한 서류·절차는 K-Startup 포털과 창업기업
+        확인 시스템의 공식 안내에서 확인된 사항입니다.
+      </p>
+
+      <!-- 어떤 혜택을 받나 -->
+      <div class="section-header box-orange">
+        어떤 혜택을 받나 — 지원금과 비금전적 지원
+      </div>
+      <p>
+        사업화자금 측면에서, 청년창업사관학교는
+        <span class="hl hl-blue">일반형</span>의 경우 <strong>약 1억원</strong>,
+        <span class="hl hl-green">글로벌형</span>(해외진출 특화)의 경우
+        <strong>최대 1.5억원</strong> 수준이 예시로 제시됩니다(연도·회차·유형별
+        변동 가능). 초기창업패키지는 평균 <strong>약 7천만원 내외</strong>에서,
+        일부 공고는 <strong>최대 1억원</strong> 범위의 지원이 일반적입니다.
+        금전적 지원 외에도 멘토링, 보육공간, 네트워킹·IR 연계 등 실무 보완
+        서비스가 함께 제공되는 점이 특징입니다. 이러한 한도·혜택은 정부 공고문과
+        포털 사업소개 자료에서 제시된 범위입니다.
+      </p>
+      <p>
+        다수 사업에서 총사업비 구성은
+        <span class="hl hl-yellow">정부지원 ≤ 70%</span>,
+        <span class="hl hl-blue">자부담 ≥ 30%</span>의 구조를 채택하는 경향이
+        있습니다(프로그램별 예외 존재). 자부담은 현금·현물 비중, 지급 시점, 집행
+        가능 항목 등 구체 규정이 공고문에 명시되므로, 접수 전에 반드시 해당 연도
+        공고문(첨부 HWP/PDF 포함)을 확인하시기 바랍니다.
+      </p>
+
+      <!-- 비교 표 1 -->
+      <table aria-label="주요 청년창업 프로그램 비교">
+        <thead>
+          <tr>
+            <th>구분</th>
+            <th>주요 대상 및 연령 기준(예시)</th>
+            <th>지원금 범위(예시)</th>
+            <th>신청 채널</th>
+            <th>비고</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>청년창업사관학교</strong></td>
+            <td>청년 창업자(통상 만 39세 이하)</td>
+            <td>일반형 약 1억원, 글로벌형 최대 1.5억원</td>
+            <td>K-Startup 공고 또는 주관기관 공고</td>
+            <td>연도·회차별 금액 및 세부유형 변동</td>
+          </tr>
+          <tr>
+            <td><strong>초기창업패키지</strong></td>
+            <td>예비·초기 창업자(업력 기준에 따름)</td>
+            <td>평균 약 7천만원, 일부 최대 1억원</td>
+            <td>K-Startup 공고</td>
+            <td>멘토링·공간·IR 연계 등 비금전적 지원 포함</td>
+          </tr>
+          <tr>
+            <td><strong>지자체·공공기관</strong></td>
+            <td>지자체 요건(거주·업종 등) 적용</td>
+            <td>지자체별 별도 산정</td>
+            <td>지자체·기관 공고</td>
+            <td>모집 시기·한도 상이, 별도 확인 필요</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- 신청 방법 -->
+      <div class="section-header box-blue">신청 방법 — 단계별 길잡이</div>
+      <p>
+        선정 절차는 대체로 <span class="hl hl-green">온라인 신청</span> →
+        <span class="hl hl-blue">서류심사</span> →
+        <span class="hl hl-yellow">발표평가(IR·PT)</span> → 협약체결 → 사업비
+        집행/정산 순으로 진행됩니다. 공고별로 연 1회 또는 수차례 모집하며,
+        지자체 사업은 지역 여건에 따라 시기가 다릅니다. 아래 단계별 가이드는
+        공고문·포털 안내에서 공통적으로 확인된 흐름을 정리한 것입니다.
+      </p>
+
+      <ol>
+        <li>
+          <strong>공고 확인</strong>: K-Startup에서 ‘사업공고’를 검색해 본인의
+          <span class="hl hl-blue">업력·연령</span>에 맞는 사업을 찾습니다.
+          주관기관 또는 지자체 공고도 병행 확인하세요.
+        </li>
+        <li>
+          <strong>서류 준비</strong>: 지정양식의
+          <span class="hl hl-yellow">사업계획서</span>, 주민등록등본, (해당 시)
+          사업자등록증, 통장 사본, 자부담 증빙을 준비합니다. 필요 시
+          <span class="hl hl-green">창업기업확인</span>을 선진행(평균 약 20일).
+        </li>
+        <li>
+          <strong>온라인 접수</strong>: K-Startup 공고의 ‘신청’ 버튼 또는
+          주관기관 시스템을 통해 제출합니다(마감 시각 엄수).
+        </li>
+        <li>
+          <strong>평가 대응</strong>: 서류심사 통과 시 IR·PT 발표평가에
+          대비합니다. 시장성·실행력·재무계획을 수치로 명료화하세요.
+        </li>
+        <li>
+          <strong>협약·집행</strong>: 선정 후 협약을 체결하고, 항목별
+          <span class="hl hl-blue">집행 규정</span>과 정산기준에 따라 사업비를
+          집행합니다.
+        </li>
+      </ol>
+
+      <!-- 제출서류 표 2 -->
+      <table aria-label="제출서류 체크리스트">
+        <thead>
+          <tr>
+            <th>서류</th>
+            <th>포인트</th>
+            <th>비고(처리/유의)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>사업계획서(지정양식)</td>
+            <td>
+              시장·문제정의, 고객검증, 실행 일정, <strong>수치화된 재무</strong>
+            </td>
+            <td>양식·분량 엄수, 가점·감점 항목 숙지</td>
+          </tr>
+          <tr>
+            <td>주민등록등본</td>
+            <td>연령 및 거주지 확인</td>
+            <td>지자체 사업은 <strong>거주요건</strong> 여부 검토</td>
+          </tr>
+          <tr>
+            <td>사업자등록증(해당 시)</td>
+            <td>업력·업종 확인</td>
+            <td>예비/초기 구분에 유의</td>
+          </tr>
+          <tr>
+            <td>통장 사본·자부담 증빙</td>
+            <td>정부지원 ≤70%, 자부담 ≥30% 구조 확인</td>
+            <td>현금/현물 인정 비율은 공고문 참조</td>
+          </tr>
+          <tr>
+            <td>창업기업확인(필요 시)</td>
+            <td>대상 사업일 때만 요구</td>
+            <td>안내 기준 평균 <strong>약 20일</strong> 소요</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- 실무 팁 -->
+      <div class="section-header box-green">
+        실무 팁 — 선정 가능성을 높이는 준비법
+      </div>
+      <ul>
+        <li>
+          <strong>마감·예산을 역산</strong>: 모집기간과 예산 소진 속도를 고려해
+          서류 제출·보완 일정을 <span class="hl hl-yellow">역산</span>하세요.
+        </li>
+        <li>
+          <strong>자부담 구성 명료화</strong>: 자부담 비율, 현금·현물 구성을
+          <span class="hl hl-green">표로 정리</span>해 심사위원이 한눈에 보도록
+          만드세요.
+        </li>
+        <li>
+          <strong>계획의 수치화</strong>: 고객 수·단가·전환율, 개발 마일스톤,
+          월별 집행·매출 가정을 <span class="hl hl-blue">수치</span>로
+          제시하세요.
+        </li>
+        <li>
+          <strong>IR 리허설</strong>: 발표평가 비중이 높은 사업이 많습니다.
+          5~7분 피칭, 3분 질의응답을 기준으로 핵심을 압축하세요.
+        </li>
+        <li>
+          <strong>사전 상담</strong>: 주관기관(창업진흥원·지자체 등)에 문의해
+          적합 사업을 확인하고, 가점·우대 조건을 놓치지 마십시오.
+        </li>
+      </ul>
+
+      <!-- 추가 재원 -->
+      <div class="section-header box-orange">
+        추가 재원 — 융자·보증으로 숨통 트이기
+      </div>
+      <p>
+        보조금만으로는 초기 운영비가 부족할 수 있습니다. 서민금융상품인
+        <span class="hl hl-blue">햇살론유스</span>의 경우,
+        <strong>창업 1년 이내 저소득 청년사업자</strong>도 이용이 가능하도록
+        제도가 확장되었으며, <strong>최대 1,200만원</strong> 한도와
+        <strong>약 3.6%~4.5%</strong> 수준의 금리가 안내되었습니다. 또한
+        중소벤처기업부·중진공·신보 등과 연계한
+        <span class="hl hl-green">특화 융자·보증</span> 상품이 병행될 수
+        있습니다. 다만 대출·보증은 신용도, 소득, 보증요건에 따라 승인 여부가
+        달라질 수 있으므로 사전 상담으로 조건을 확인하시기 바랍니다. 이 내용은
+        정부 보도자료 및 포털 안내에서 확인된 바입니다.
+      </p>
+
+      <!-- 링크 모음 -->
+      <div class="callout">
+        <p>
+          <strong>바로가기</strong> — 공식 안내를 기준으로 준비를 시작하세요.
+        </p>
+        <p>
+          <a
+            class="btn-link"
+            href="https://k-startup.go.kr"
+            target="_blank"
+            rel="noopener"
+            >K-Startup 사업공고</a
+          >
+          <a
+            class="btn-link"
+            href="https://www.mss.go.kr/site/smba/ex/bbs/View.do?bcIdx=1056086&cbIdx=310&parentSeq=1056086"
+            target="_blank"
+            rel="noopener"
+            >중소벤처기업부 2025 공고 예시</a
+          >
+        </p>
+        <p style="margin-top: 8px; color: #415161">
+          주의: 공고(회차·유형)별 세부 규정과 금액·일정은 다를 수 있습니다.
+          반드시 해당 연도의 공고문(첨부 HWP/PDF 포함)을 최종 근거로
+          확인하십시오.
+        </p>
+      </div>
+
+      <!-- 주의사항/리스크 -->
+      <div class="section-header box-blue">
+        주의할 점 — 리스크와 대안적 시각
+      </div>
+      <ul>
+        <li>
+          <span class="hl hl-yellow">자부담 부담</span>: 초기 창업자에게 30%
+          내외 자부담은 자금조달 리스크가 큽니다.
+        </li>
+        <li>
+          <span class="hl hl-green">높은 경쟁률</span>: 모집 대비 신청이 몰리는
+          회차는 선정이 불확실합니다.
+        </li>
+        <li>
+          <span class="hl hl-blue">세부요건 다양</span>: 지자체·프로그램별
+          거주지, 업력, 업종 제한에 따라 신청 가능성이 달라집니다.
+        </li>
+        <li>
+          연도별 예산·모집시기 변동: 특히 하반기 일정을 수시로 확인해야 합니다.
+        </li>
+      </ul>
+      <p>
+        다른 시각도 존재합니다. 예컨대 일부 창업자는 보조금 의존보다
+        <span class="hl hl-yellow">시장 매출 검증</span>을 우선시하여 최소한의
+        외부자금만 활용하길 권합니다. 반면 정책자금·보조금을
+        <span class="hl hl-green">마중물</span>로 삼아 제품 완성도와 초기
+        고객확보를 앞당기려는 접근도 타당합니다. 어느 쪽이든 핵심은
+        <span class="hl hl-blue">집행 규정 준수</span>와
+        <strong>명료한 실행계획</strong>입니다.
+      </p>
+
+      <!-- 마무리 -->
+      <div class="section-header box-green">
+        결론 — 지금 당장 할 일과 다음 확인 포인트
+      </div>
+      <p>
+        정리하면, 청년창업지원금은 <strong>청년창업사관학교</strong>와
+        <strong>초기창업패키지</strong>가 양대 축이며, 다수의 지자체·공공기관
+        프로그램이 보완적으로 존재합니다. 신청은 <strong>K-Startup</strong>을
+        중심으로 온라인 접수하고,
+        <strong>서류심사–발표평가–협약–집행/정산</strong>의 단계로 진행됩니다.
+        지원금은 사업·유형·회차별로 달라지지만, 예시 기준으로는 청년창업사관학교
+        일반형 약 1억원, 글로벌형 최대 1.5억원, 초기창업패키지 평균 약
+        7천만원(일부 최대 1억원)이 제시됩니다. 많은 사업에서 총사업비는 정부지원
+        ≤70%, 자부담 ≥30%의 구조를 취합니다.
+      </p>
+
+      <p>지금 바로 할 일은 간단합니다.</p>
+      <ol>
+        <li>
+          K-Startup에서 업력·연령에 맞는 <strong>사업공고</strong>를 검색하고,
+          해당 공고문(첨부 HWP/PDF)을 다운로드합니다.
+        </li>
+        <li>
+          사업계획서, 주민등록등본, (해당 시) 사업자등록증, 통장 사본,
+          <strong>자부담 증빙</strong>을 체크리스트로 정리합니다.
+        </li>
+        <li>
+          필요 시 <strong>창업기업확인</strong>을 즉시 신청해 처리기간(평균 약
+          20일)을 흡수합니다.
+        </li>
+        <li>
+          IR·PT 자료를 수치 중심으로 압축해 <strong>발표 연습</strong>을
+          시작합니다.
+        </li>
+      </ol>
+
+      <div class="callout">
+        <p>
+          <strong>앞으로 더 살펴볼 부분</strong> — 최신 공고 확인이 필요한 쟁점
+        </p>
+        <ul>
+          <li>
+            2025년 하반기 및 지자체별
+            <strong>모집일정</strong>·접수기간(지역·회차별 변동).
+          </li>
+          <li>
+            공고별 <strong>자부담 예외</strong>·현금 비중, 집행 가능
+            항목(연구개발비·시제품비 등) 세부 규정.
+          </li>
+          <li>
+            농식품·해양·문화콘텐츠 등 <strong>특화형</strong> 사업의
+            금액·우대조건 최신판.
+          </li>
+          <li>
+            중진공·신보 보증 연계 융자상품의
+            <strong>2025 하반기</strong> 조건(금리·보증비율) 변동.
+          </li>
+        </ul>
+        <p style="color: #3b4c58">
+          위 항목은 회차·기관에 따라 수시로 바뀔 수 있으므로, 지원 직전의 공식
+          공고를 반드시 재확인하시기 바랍니다.
+        </p>
+      </div>
+
+      <p class="footnote">
+        출처 안내(간접 인용): 본 글은 중소벤처기업부의 2025년 청년창업사관학교
+        모집 공고, 정부24에 게시된 청년창업사관학교·세계(글로벌)창업사관학교
+        공고문, K-Startup 포털의 사업공고·사업소개 및 창업기업 확인시스템 안내,
+        그리고 정부 보도(햇살론유스 관련) 등 공식 자료를 바탕으로
+        작성되었습니다. 세부 금액·일정·집행 규정은 해당 연도의 공고문을 최종
+        기준으로 삼으시기 바랍니다. (확인 기준: 2025-09-08)
+      </p>
+    </main>
+  </body>
+</html>
